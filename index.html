@@ -1,0 +1,97 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>S&amp;A Roupas e Acessórios | Taubaté</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Libre+Franklin:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--g:#1d1c1e;--v:#c8232c;--i:#1f3a78;--p:#efe9dc;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 16px/1.5 "Libre Franklin",sans-serif;background:var(--g);color:var(--p);padding-bottom:80px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Bebas Neue",sans-serif;font-weight:400;letter-spacing:.02em}
+.mono{font:500 12px "Roboto Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);}
+.hero .foto{position:relative;background:#000}
+.hero .foto img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.pesp{height:0;border-top:3px dashed var(--v);margin:0}
+.hero .txt{padding:32px var(--m) 44px;max-width:640px}
+.hero .mono{color:#c9c1b0;margin-bottom:12px}
+h1{font-size:clamp(64px,19vw,150px);line-height:.88;margin-bottom:18px}
+h1 b{color:var(--v);font-weight:400}
+.hero p{font-size:18px;max-width:30em;color:#ddd6c6}
+.btn{display:inline-block;margin-top:24px;background:var(--v);color:#fff;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:2px;letter-spacing:.02em}
+section{padding:56px var(--m)}
+.papel{background:var(--p);color:var(--g);background-image:linear-gradient(rgba(31,58,120,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(31,58,120,.07) 1px,transparent 1px);background-size:28px 28px}
+.cab{margin-bottom:28px;max-width:1200px;margin-inline:auto}
+.cab .mono{color:var(--v)}
+h2{font-size:clamp(44px,11vw,84px);line-height:.92;margin-top:6px}
+.grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:1200px;margin:0 auto}
+.molde{background:#fffdf7;border:1px solid #cfc6b2;padding:10px;display:flex;flex-direction:column;min-width:0}
+.molde .ph{background:#d9d1c0}
+.molde .ph img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.cota{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed var(--i);color:var(--i);padding:8px 0 6px;font:500 10px "Roboto Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
+.cota span:last-child{text-align:right}
+.molde h3{font-size:28px;line-height:1;margin:10px 0 12px}
+.ped{margin-top:auto;text-align:center;background:var(--g);color:var(--p);text-decoration:none;font-weight:700;font-size:14px;padding:12px 8px;border-radius:2px}
+.looks .tira{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:1200px;margin:0 auto}
+.looks .tira img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.looks p{max-width:1200px;margin:18px auto 0;color:#c9c1b0}
+.looks h2{color:var(--p)} .looks .cab .mono{color:#e86a70}
+.loja{display:grid;gap:28px;max-width:1200px;margin:0 auto;grid-template-columns:minmax(0,1fr)}
+.loja img{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid #cfc6b2}
+.loja .nota{font-family:"Bebas Neue";font-size:64px;line-height:1;color:var(--v)}
+.loja p{margin-top:10px}
+.passos{list-style:none;padding:0;display:grid;gap:12px;max-width:1200px;margin:0 auto;grid-template-columns:minmax(0,1fr)}
+.passos li{border:1px dashed var(--i);padding:18px;background:#fffdf7;color:var(--g)}
+.passos b{font:400 44px "Bebas Neue";color:var(--v);display:block;line-height:1}
+.fim{text-align:center;background:var(--v);color:#fff}
+.fim h2{margin-bottom:18px} .fim .btn{background:var(--g);margin-top:6px}
+.fixo{position:fixed;left:var(--m);right:var(--m);bottom:14px;background:var(--v);color:#fff;text-align:center;text-decoration:none;font-weight:700;padding:15px;border-radius:2px;transform:translateY(170%);transition:transform .3s;z-index:9}
+.fixo.on{transform:none}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+@media(min-width:900px){
+ :root{--m:56px}
+ .hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(88vh,820px);align-items:stretch}
+ .hero .foto{order:2} .hero .foto img{height:100%;aspect-ratio:auto}
+ .hero .txt{align-self:center;padding:40px var(--m);max-width:none}
+ .pesp{display:none}
+ .grade{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+ .loja{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center}
+ .passos{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .fixo{display:none} body{padding-bottom:0}
+}
+</style><link rel="stylesheet" href="kit.css"><style>.kx,.kx *{box-sizing:border-box}.kx{position:relative;font-family:"Libre Franklin", sans-serif;font-size:16px;line-height:1.55;text-align:left;width:100vw;margin:0 0 0 calc(50% - 50vw);max-width:none;grid-column:1/-1}html,body{overflow-x:clip}
+.kx-b{padding:clamp(68px,9vw,128px) clamp(20px,8.33vw,120px);margin:0}@media(min-width:1500px){.kx-b{padding-left:calc(50vw - 600px);padding-right:calc(50vw - 600px)}}
+.kx h2{font-family:"Bebas Neue", sans-serif;font-weight:400;font-style:normal;text-transform:none;font-size:clamp(44px,5.00vw,72px);line-height:1.1;margin:0 0 clamp(28px,4vw,52px);padding:0;color:inherit;text-align:left;text-wrap:balance;max-width:none;background:none;border:0}
+.kx p{margin:0;max-width:36em;color:inherit;font-size:inherit;opacity:1;text-align:left}.kx-e{background:rgb(29,28,30);color:rgb(255,255,255)}.kx-m{background:rgb(29,28,30);color:rgb(239,233,220)}.kx-q{background:rgb(29,28,30);color:rgb(239,233,220)}
+.kx-d{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(36px,4vw,60px) 32px}.kx figure{margin:0;padding:18px 0 0;border-top:1px solid currentColor;grid-column:span 2}.kx figure:first-child{grid-column:1/-1}.kx-3 figure{grid-column:span 3}.kx-2 figure{grid-column:1/-1}
+.kx blockquote{margin:0;padding:0;border:0;font-family:inherit;font-size:1.12em;line-height:1.45;color:inherit;font-style:normal;background:none}.kx figure:first-child blockquote{font-size:clamp(25px,3.1vw,44px);line-height:1.22;max-width:24em;text-wrap:balance}.kx figcaption{margin-top:14px;font-size:15px;font-weight:600;color:inherit}
+.kx-m{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px);align-items:start}.kx form{background:#fff;color:rgb(24,20,20);padding:clamp(20px,3vw,40px);display:grid;gap:12px;margin:0;width:100%;max-width:none;border:0;border-radius:0;box-shadow:0 0 0 1px rgb(24 20 20/.2)}
+.kx fieldset{border:0;padding:0;margin:0;min-width:0}.kx legend,.kx .kx-l{font-weight:600;padding:0;font-size:16px;margin:0;display:block;min-height:0;color:inherit}.kx-o{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 6px}
+.kx .kx-o label{display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;margin:0;border:1px solid rgb(24,20,20);line-height:1.2;font-size:16px;color:rgb(24,20,20);background:#fff;font-weight:400}.kx .kx-o label:has(:checked){background:rgb(29,28,30);color:rgb(239,233,220);border-color:rgb(29,28,30)}.kx-o label:has(:focus-visible){outline:3px solid;outline-offset:2px}
+.kx input[type=text]{font-family:inherit;border:1px solid rgb(24,20,20);border-radius:0;padding:8px 12px;background:#fff;color:rgb(24,20,20);margin:0}.kx input::placeholder{color:rgb(105,98,98)}.kx [data-msg]{border-left:3px solid rgb(29,28,30);padding-left:14px;min-height:4.7em}
+.kx a.kx-a{display:flex;align-items:center;justify-content:center;min-height:54px;padding:12px 20px;background:rgb(29,28,30);color:rgb(239,233,220);font-weight:600;text-decoration:none;border:0;border-radius:2px;width:100%;text-align:center}
+.kx-q{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(48px,7vw,110px);align-items:start}.kx details{border:0;border-bottom:1px solid currentColor;padding:0;margin:0;background:none}.kx summary{font-weight:600;font-size:1.1em;padding:14px 0;line-height:1.3;color:inherit}.kx details p{padding:0 36px 20px 0}
+.kx table{width:100%;border-collapse:collapse;font-size:inherit;color:inherit}.kx th,.kx td{text-align:left;font-weight:400;padding:12px 0;border:0;border-bottom:1px solid currentColor;background:none;color:inherit}.kx td{text-align:right}.kx .kx-f{opacity:.72}
+@media(max-width:800px){.kx-m,.kx-q,.kx-d{grid-template-columns:minmax(0,1fr)}.kx figure,.kx figure:first-child{grid-column:1/-1}}</style></head><body>
+<header class="hero">
+ <div class="foto"><img src="img/fachada.jpg" alt="Fachada da S&A Roupas e Acessórios, na Av. Independência" fetchpriority="high"></div>
+ <div class="txt"><p class="mono">Taubaté · Av. Independência, 1526</p>
+ <h1>S<b>&amp;</b>A<br>Roupas</h1>
+ <p>Blusas de viscose, regatas e shorts jeans para montar o look do dia. Escolha a peça e peça direto no WhatsApp.</p>
+ <a class="btn" href="#vitrine">Ver a vitrine</a></div>
+</header>
+<hr class="pesp">
+<section class="papel" id="vitrine"><div class="cab"><p class="mono">Cartela de peças</p><h2>O que tem na vitrine</h2></div>
+<div class="grade"><article class="molde"><div class="ph"><img src="img/jeans.jpg" alt="Shorts jeans" loading="lazy"></div><div class="cota"><span>REF 01</span><span>Índigo escuro, cintura alta</span></div><h3>Shorts jeans</h3><a class="ped" href="https://wa.me/5512997564328?text=Oi%21%20Vi%20o%20site%20da%20S%26A%20e%20quero%20saber%20dos%20shorts%20jeans.">Pedir pelo WhatsApp</a></article><article class="molde"><div class="ph"><img src="img/arara.jpg" alt="Blusas de viscose" loading="lazy"></div><div class="cota"><span>REF 02</span><span>Regatas de caimento leve</span></div><h3>Blusas de viscose</h3><a class="ped" href="https://wa.me/5512997564328?text=Oi%21%20Vi%20o%20site%20da%20S%26A%20e%20quero%20saber%20das%20blusas%20de%20viscose.">Pedir pelo WhatsApp</a></article><article class="molde"><div class="ph"><img src="img/estampada.jpg" alt="Blusa estampada" loading="lazy"></div><div class="cota"><span>REF 03</span><span>Manga curta, estampa de folhas</span></div><h3>Blusa estampada</h3><a class="ped" href="https://wa.me/5512997564328?text=Oi%21%20Vi%20o%20site%20da%20S%26A%20e%20quero%20saber%20da%20blusa%20estampada.">Pedir pelo WhatsApp</a></article><article class="molde"><div class="ph"><img src="img/look-pink.jpg" alt="Regata rosa pink" loading="lazy"></div><div class="cota"><span>REF 04</span><span>Para combinar com o jeans</span></div><h3>Regata rosa pink</h3><a class="ped" href="https://wa.me/5512997564328?text=Oi%21%20Vi%20o%20site%20da%20S%26A%20e%20quero%20saber%20da%20regata%20rosa%20pink.">Pedir pelo WhatsApp</a></article><article class="molde"><div class="ph"><img src="img/look-cinza.jpg" alt="Regata cinza-azulada" loading="lazy"></div><div class="cota"><span>REF 05</span><span>Tom suave, fácil de combinar</span></div><h3>Regata cinza-azulada</h3><a class="ped" href="https://wa.me/5512997564328?text=Oi%21%20Vi%20o%20site%20da%20S%26A%20e%20quero%20saber%20da%20regata%20cinza-azulada.">Pedir pelo WhatsApp</a></article><article class="molde"><div class="ph"><img src="img/flatlay.jpg" alt="Look completo" loading="lazy"></div><div class="cota"><span>REF 06</span><span>Blusa + shorts jeans</span></div><h3>Look completo</h3><a class="ped" href="https://wa.me/5512997564328?text=Oi%21%20Vi%20o%20site%20da%20S%26A%20e%20quero%20montar%20um%20look%20com%20blusa%20e%20shorts%20jeans.">Pedir pelo WhatsApp</a></article></div></section>
+<section class="looks"><div class="cab"><p class="mono">Looks da loja</p><h2>Jeans com blusa, do jeito que a gente veste</h2></div>
+<div class="tira"><img src="img/look-estampa.jpg" alt="Blusa estampada com shorts jeans" loading="lazy"><img src="img/look-pink.jpg" alt="Regata rosa pink com shorts jeans" loading="lazy"><img src="img/look-cinza.jpg" alt="Regata cinza-azulada com shorts jeans" loading="lazy"></div>
+<p>Fotos reais publicadas pela loja.</p></section>
+<!--kx--><div class="kx"><div class="kx-b kx-e"><h2>Quem já veio conta</h2><div class="kx-d kx-4"><figure data-entra=sobe><blockquote>Loja excelente, ótimo atendimento roupas com preços bons</blockquote><figcaption>Davi A., no Google</figcaption></figure><figure><blockquote>Ótimo atendimento, com muitas opções de roupas de qualidade</blockquote><figcaption>Larissa O., no Google</figcaption></figure><figure><blockquote>Amo a loja SA , já sou cliente a anos e sempre fui muito bem recebida.</blockquote><figcaption>Julyane F., no Google</figcaption></figure><figure><blockquote>Loja maravilhosa atendimento nota 10 preço justo, roupas com alta qualidade super recomendo</blockquote><figcaption>Yasmin G., no Google</figcaption></figure></div></div><div class="kx-b kx-m"><div><h2>Diga o que você procura</h2><p>Conte o que você quer. A mensagem se escreve sozinha e você só envia.</p></div><form data-pedido="5512997564328" data-oi="Oi! Vim pelo site e quero" data-verbo="ver" data-vazio="ver o que tem na loja" data-fim="Pode me mandar fotos e valores?"><label class="kx-l" for="kxd">Algum detalhe? (opcional)</label><input id="kxd" type="text" maxlength="160" placeholder="Tamanho, cor ou ocasião" autocomplete="off"><p class="kx-l">Sua mensagem</p><p data-msg aria-live="polite">Oi! Vim pelo site e quero ver o que tem na loja.</p><a class="kx-a" data-btn data-envia href="https://wa.me/5512997564328?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20ver%20o%20que%20tem%20na%20loja." target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div><div class="kx-b kx-q"><div><h2>Antes de vir</h2><div><details open><summary>Como eu compro?</summary><p>Escolha o que você quer aqui no site. O WhatsApp abre com a mensagem pronta e você só envia.</p></details><details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, junto com o que tem no dia.</p></details><details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp: a gente responde para o seu endereço.</p></details><details><summary>Tem o meu tamanho?</summary><p>Diga o seu tamanho na conversa e a gente confere o que tem na loja.</p></details></div></div><div><h2>Horário</h2><table><tbody><tr><th scope="row">Segunda</th><td>9h às 18h</td></tr><tr><th scope="row">Terça</th><td>9h às 18h</td></tr><tr><th scope="row">Quarta</th><td>9h às 18h</td></tr><tr><th scope="row">Quinta</th><td>9h às 18h</td></tr><tr><th scope="row">Sexta</th><td>9h às 18h</td></tr><tr><th scope="row">Sábado</th><td>9h às 16h</td></tr><tr><th scope="row">Domingo</th><td>9h às 13h</td></tr></tbody></table></div></div></div><script>addEventListener("load",function(){var m=document.querySelector(".kx-m"),f=[].filter.call(document.querySelectorAll("a,div"),function(x){return getComputedStyle(x).position=="fixed"&&(/wa\.me/.test(x.href||"")||x.querySelector("a[href*='wa.me']"))});
+if(window.IntersectionObserver)new IntersectionObserver(function(e){f.forEach(function(x){x.style.visibility=e[0].isIntersecting?"hidden":""})}).observe(m)})</script><!--/kx--><section class="papel"><div class="loja"><img src="img/fachada.jpg" alt="Fachada da loja" loading="lazy"><div><p class="mono" style="color:var(--v)">A loja</p><div class="nota">4,8 ★</div><p>47 avaliações no Google.</p><p><b>Av. Independência, 1526</b><br>Independência, Taubaté - SP, 12031-001</p><a class="btn" style="background:var(--g);color:var(--p)" href="https://maps.google.com/?cid=2942722486728460914">Abrir no mapa</a></div></div></section>
+<section class="papel" style="padding-top:0"><div class="cab"><p class="mono">Como pedir</p><h2>Três passos</h2></div>
+<ol class="passos"><li><b>1</b>Escolha a peça na vitrine.</li><li><b>2</b>Toque em pedir: a mensagem já sai pronta no WhatsApp.</li><li><b>3</b>A loja responde com tamanhos e valores.</li></ol></section>
+<section class="fim"><h2>Bora montar seu look?</h2><a class="btn" href="https://wa.me/5512997564328?text=Oi%21%20Vi%20o%20site%20da%20S%26A%20e%20quero%20ver%20as%20pe%C3%A7as.">Chamar no WhatsApp</a></section>
+<a class="fixo" id="fx" href="https://wa.me/5512997564328?text=Oi%21%20Vi%20o%20site%20da%20S%26A%20e%20quero%20ver%20as%20pe%C3%A7as.">Pedir no WhatsApp</a>
+<script>const f=document.getElementById('fx');addEventListener('scroll',()=>f.classList.toggle('on',scrollY>innerHeight*.8),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
